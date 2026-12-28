@@ -1,0 +1,22 @@
+{
+    "101": {
+        "attendance": 96,
+        "status": "Eligible"
+    },
+    "102": {
+        "attendance": 88,
+        "status": "Eligible"
+    },
+    "103": {
+        "attendance": 76,
+        "status": "Eligible"
+    },
+    "104": {
+        "attendance": 91,
+        "status": "Eligible"
+    },
+    "105": {
+        "attendance": 64,
+        "status": "Shortage"
+    }
+}

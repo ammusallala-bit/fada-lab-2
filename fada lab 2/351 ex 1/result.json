@@ -1,0 +1,47 @@
+[
+    {
+        "ID": "101",
+        "Name": "Ananya",
+        "Total": 274,
+        "Average": 91.33,
+        "Grade": "A",
+        "Attendance": 96,
+        "Status": "Eligible"
+    },
+    {
+        "ID": "102",
+        "Name": "Karthik",
+        "Total": 218,
+        "Average": 72.67,
+        "Grade": "B",
+        "Attendance": 88,
+        "Status": "Eligible"
+    },
+    {
+        "ID": "103",
+        "Name": "Meera",
+        "Total": 145,
+        "Average": 48.33,
+        "Grade": "C",
+        "Attendance": 76,
+        "Status": "Eligible"
+    },
+    {
+        "ID": "104",
+        "Name": "Rohan",
+        "Total": 245,
+        "Average": 81.67,
+        "Grade": "A",
+        "Attendance": 91,
+        "Status": "Eligible"
+    },
+    {
+        "ID": "105",
+        "Name": "Divya",
+        "Total": 105,
+        "Average": 35.0,
+        "Grade": "F",
+        "Attendance": 64,
+        "Status": "Shortage"
+    }
+]
